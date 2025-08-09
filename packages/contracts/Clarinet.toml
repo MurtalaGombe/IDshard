@@ -1,0 +1,31 @@
+[project]
+name = "idshard-contracts"
+description = "IDShard smart contracts for decentralized identity verification"
+authors = ["IDShard Team"]
+telemetry = false
+cache_dir = "./.clarinet"
+requirements = []
+
+[contracts.identity-token]
+path = "contracts/identity-token.clar"
+depends_on = []
+
+[contracts.identity-registry]
+path = "contracts/identity-registry.clar"
+depends_on = ["identity-token"]
+
+[contracts.verification-oracle]
+path = "contracts/verification-oracle.clar"
+depends_on = ["identity-registry"]
+
+# Testnet configuration
+[repl.testnet]
+bitcoin_rpc_url = "https://blockstream.info/testnet/api"
+bitcoin_rpc_username = ""
+bitcoin_rpc_password = ""
+
+# Mainnet configuration
+[repl.mainnet]
+bitcoin_rpc_url = "https://blockstream.info/api"
+bitcoin_rpc_username = ""
+bitcoin_rpc_password = ""

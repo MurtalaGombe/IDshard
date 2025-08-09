@@ -1,0 +1,54 @@
+{
+  "name": "idshard",
+  "version": "0.1.0",
+  "description": "A Web3 identity solution where each user's verified ID token is securely stored in their Web3 wallet",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "test:unit": "turbo run test:unit",
+    "test:integration": "turbo run test:integration",
+    "test:contracts": "turbo run test:contracts",
+    "test:coverage": "turbo run test:coverage",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "deploy:dev": "turbo run deploy:dev",
+    "deploy:staging": "turbo run deploy:staging",
+    "deploy:prod": "turbo run deploy:prod",
+    "contracts:deploy": "clarinet deploy",
+    "contracts:test": "clarinet test"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "turbo": "^1.10.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/idshard/idshard.git"
+  },
+  "keywords": [
+    "web3",
+    "identity",
+    "blockchain",
+    "stacks",
+    "privacy",
+    "verification",
+    "did",
+    "soulbound",
+    "zkp"
+  ],
+  "author": "IDShard Team",
+  "license": "MIT"
+}
